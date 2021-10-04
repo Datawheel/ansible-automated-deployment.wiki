@@ -42,11 +42,12 @@ Now that we have those available, we are able to use them in variables inside th
 We are going to delete the default user and add a password to the read-only user, and also make it accessible from outside the machine:
 
 ```
+clickhouse_readonly_networks:
+  - ::/0
 clickhouse_users_default:
   - { name: "readonly", 
       password: "{{ lookup('env', 'CLICKHOUSE_RO_PASS') }}",
-      networks: 
-        - ::/0, 
+      networks: "{{ clickhouse_readonly_networks }}", 
       profile: "readonly", 
       quota: "default", 
       comment: "Example of user with readonly access" }
