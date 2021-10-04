@@ -1,1 +1,1 @@
-https://docs.ansible.com/ansible/latest/reference_appendices/config.html#ansible-configuration-settings
+*For more details, please follow the documentation of the ansible configuration [settings](https://docs.ansible.com/ansible/latest/reference_appendices/config.html#ansible-configuration-settings)*
