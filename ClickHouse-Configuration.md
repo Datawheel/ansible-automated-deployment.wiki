@@ -1,4 +1,4 @@
-### Default Users
+## Default Users
 
 With the default configuration, the role creates the following users on clickhouse:
 
