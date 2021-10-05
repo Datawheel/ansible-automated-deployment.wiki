@@ -76,7 +76,7 @@ clickhouse_users_default:
       comment: "Example of user with readonly access" }
 ```
 
-*Working on progress: delete the default user for security reasons*
+*Work in progress: delete the default user for security reasons*
 
 ### Add Custom Users
 
